@@ -484,15 +484,15 @@ message People{
 
 1. 首先pb文件夹建立在src下面
 
-   ![image-20210411105505766](GO%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%BC%80%E5%8F%91.assets/image-20210411105505766.png)
+   ![pb](https://raw.githubusercontent.com/qwehua-github/images/main/image-20210411105505766.png)
 
    pb下的package 要设置成pb
 
-   ![image-20210411105722647](GO%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%BC%80%E5%8F%91.assets/image-20210411105722647.png)
+   ![package](https://raw.githubusercontent.com/qwehua-github/images/main/image-20210411105722647.png)
 
 2. goland开启模块代理
 
-   ![image-20210411105430411](GO%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%BC%80%E5%8F%91.assets/image-20210411105430411.png)
+   ![mould](https://raw.githubusercontent.com/qwehua-github/images/main/image-20210411105430411.png)
 
 3. 下载依赖
 
@@ -501,7 +501,6 @@ message People{
    go mod tidy
    ```
 
-   ![image-20210411105617167](GO%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%BC%80%E5%8F%91.assets/image-20210411105617167.png)
 
 ---
 
@@ -695,4 +694,4 @@ Micro是一个专职于简化分布式系统开发的微服务生态系统。由
 
 ---
 
-![image-20210411124825452](GO%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1%E5%BC%80%E5%8F%91.assets/image-20210411124825452.png)
+![mirco](https://raw.githubusercontent.com/qwehua-github/images/main/image-20210411124825452.png)
